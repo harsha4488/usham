@@ -13,7 +13,7 @@
   position: absolute;
   z-index: -2;
   inset: -5%;
-  background-image: url("images/hero.svg");
+  background-image: url("https://www.almayuf.com/project5.jpg");
   background-position: center;
   background-size: cover;
   transform: scale(1.04);
@@ -49,3 +49,10 @@
 @media (prefers-reduced-motion: reduce) {
   .hero::before, .hero::after { animation: none !important; transform: none !important; }
 }
+
+/* Expanded photographic gallery */
+.gallery-grid-rich { grid-template-columns: 1.4fr 1fr 1fr; }
+.gallery-grid-rich figure { height: 255px; }
+.gallery-grid-rich figure.gallery-large { height: 330px; }
+.photo-disclaimer { margin: 18px 0 0; color: #74818c; font-size: 11px; line-height: 1.6; }
+@media(max-width:680px) { .gallery-grid-rich { grid-template-columns: 1fr 1fr; } .gallery-grid-rich figure, .gallery-grid-rich figure.gallery-large { height: 190px; } .gallery-grid-rich figure.gallery-large { grid-column: span 2; } }
